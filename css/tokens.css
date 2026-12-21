@@ -1,0 +1,32 @@
+:root {
+  /* Palette Cuir, Or & Parchemin */
+  --bg-parchment: #f1e2bd;
+  --bg-parchment-soft: #f6e9c8;
+  --parchemin-ombre: #d9c08a;
+  --ink-primary: #2e2218;
+  --ink-muted: #5e3719;
+
+  --brun-fonce: #2e2218;
+  --bronze-dark: #4a321b;
+  --bronze-mid: #7a4a2b;
+  --brun-cuir-clair: #9a6238;
+  --bronze-border: #c9a24a;
+  --gold-accent: #f0d68a;
+  --text-on-bronze: #f6ead0;
+
+  /* Accent discret pour l'indice / repères */
+  --forest-deep: #1e4d34;
+  --forest-mid: #2f6b2f;
+  --forest-soft: rgba(47, 107, 47, 0.14);
+
+  /* Rayons & ombres */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-card: 0 8px 24px rgba(26, 18, 11, 0.32);
+  --shadow-gold: 0 0 0 2px rgba(240, 214, 138, 0.55);
+
+  /* Typographie */
+  --font-sans: "Cinzel", "Trajan Pro", Georgia, "Times New Roman", serif;
+  --font-display: "Cinzel", "Trajan Pro", Georgia, "Times New Roman", serif;
+}
