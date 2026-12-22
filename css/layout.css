@@ -9,7 +9,8 @@ html,
 body {
   margin: 0;
   padding: 0;
-  height: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
   background: #1a120b;
   color: var(--ink-primary);
   font-family: var(--font-sans);
@@ -40,8 +41,9 @@ body {
 .topbar__stats {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   min-width: 0;
+  flex-wrap: wrap;
   font-size: clamp(0.8rem, 2.4vw, 0.98rem);
 }
 
@@ -55,7 +57,8 @@ body {
 .topbar__actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
+  flex-shrink: 0;
 }
 
 /* Navigation horizontale PC */
@@ -86,6 +89,13 @@ body {
   flex-direction: column;
 }
 
+.screen {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
 .screen[hidden] {
   display: none;
 }
@@ -104,6 +114,16 @@ body {
 }
 
 @media (min-width: 1024px) {
+  html,
+  body {
+    height: 100%;
+  }
+
+  .app-shell {
+    height: 100dvh;
+    overflow: hidden;
+  }
+
   .desktop-nav {
     display: flex;
     align-items: center;
@@ -119,6 +139,7 @@ body {
     align-items: stretch;
     gap: 18px;
     padding: 16px 20px;
+    overflow: hidden;
   }
 
   .rail-sidebar {
@@ -126,6 +147,11 @@ body {
     flex-direction: column;
     gap: 14px;
     min-height: 0;
+    overflow-y: auto;
+  }
+
+  .view-stage {
+    overflow-y: auto;
   }
 
   .rail-actions {
@@ -135,3 +161,19 @@ body {
     gap: 10px;
   }
 }
+.view-stage {
+    width: 100%;
+    min-width: 0;
+    overflow-y: auto;
+  }
+
+  .screen[data-screen="home"] {
+    width: 100%;
+  }
+
+  .screen[data-screen="home"] .hero-card--home {
+    width: 100%;
+    max-width: none;
+    justify-items: stretch;
+  }
+  

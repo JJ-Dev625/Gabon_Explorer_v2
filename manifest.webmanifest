@@ -1,13 +1,17 @@
 {
-  "name": "Gabon Explorer",
+  "id": "./",
+  "name": "Gabon Explorer — Atlas & Quiz Interactif",
   "short_name": "GabonExplorer",
-  "description": "Jeu d'exploration et quiz interactif sur le Gabon.",
+  "description": "Atlas interactif, jeu d'association des 9 provinces et quiz éducatif sur le Gabon.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait-primary",
   "background_color": "#f1e2bd",
   "theme_color": "#2e2218",
   "lang": "fr",
+  "dir": "ltr",
+  "categories": ["education", "games"],
   "icons": [
     {
       "src": "./assets/images/icon-192.png",
@@ -19,7 +23,13 @@
       "src": "./assets/images/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

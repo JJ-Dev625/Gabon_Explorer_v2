@@ -12,12 +12,16 @@
   --brun-cuir-clair: #9a6238;
   --bronze-border: #c9a24a;
   --gold-accent: #f0d68a;
+  --gold-bright: #ffd166;
   --text-on-bronze: #f6ead0;
 
-  /* Accent discret pour l'indice / repères */
+  /* Accents carte, repères & retours quiz */
   --forest-deep: #1e4d34;
   --forest-mid: #2f6b2f;
   --forest-soft: rgba(47, 107, 47, 0.14);
+  --emerald-map: #10b881;
+  --status-success: #1e7f4e;
+  --status-error: #a62c2b;
 
   /* Rayons & ombres */
   --radius-sm: 8px;
@@ -26,7 +30,7 @@
   --shadow-card: 0 8px 24px rgba(26, 18, 11, 0.32);
   --shadow-gold: 0 0 0 2px rgba(240, 214, 138, 0.55);
 
-  /* Typographie */
-  --font-sans: "Cinzel", "Trajan Pro", Georgia, "Times New Roman", serif;
+  /* Typographie (affichage gravé + corps plus lisible) */
   --font-display: "Cinzel", "Trajan Pro", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
 }
